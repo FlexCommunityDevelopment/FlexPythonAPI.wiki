@@ -6,6 +6,8 @@ Some links I found usefull when getting Pythonnet running:
 
 * [Python.net - last update two years ago, seems to be living on in GitHub now where there is recent activity](http://sourceforge.net/projects/pythonnet/)
 
+* [pythonnet source code home](https://github.com/pythonnet/pythonnet)
+
 * [Python.net compiled as AnyCPU issue for 64 bit machines](https://mail.python.org/pipermail/pythondotnet/2011-February/001079.html)
 
 * [How to check if a binary is 32 or 64 bit on Windows](http://superuser.com/questions/358434/how-to-check-if-a-binary-is-32-or-64-bit-on-windows)
@@ -15,8 +17,6 @@ Some links I found usefull when getting Pythonnet running:
 * [.Net corflags utility](http://stackoverflow.com/questions/18608785/how-to-interpret-the-corflags-flags)
 
 * [Python.Runtime fails on .Net 4.5 and up](https://github.com/pythonnet/pythonnet/issues/3)
-
-* [pythonnet source code home](https://github.com/pythonnet/pythonnet)
 
 * [Windows 8.1 SDK](https://msdn.microsoft.com/en-us/windows/desktop/bg162891.aspx)
 
