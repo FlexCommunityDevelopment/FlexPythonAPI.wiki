@@ -4,7 +4,7 @@ Some links I found usefull when getting Pythonnet running:
 
 * [A synchronized queue class](https://docs.python.org/2/library/queue.html)
 
-* [Python.net](http://sourceforge.net/projects/pythonnet/)
+* [Python.net - last update two years ago, seems to be living on in GitHub now where there is recent activity](http://sourceforge.net/projects/pythonnet/)
 
 * [Python.net compiled as AnyCPU issue for 64 bit machines](https://mail.python.org/pipermail/pythondotnet/2011-February/001079.html)
 
