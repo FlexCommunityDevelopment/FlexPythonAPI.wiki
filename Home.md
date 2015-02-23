@@ -4,9 +4,9 @@ Some links I found usefull when getting Pythonnet running:
 
 * [A synchronized queue class](https://docs.python.org/2/library/queue.html)
 
-* [pythonnet - last update two years ago, seems to be living on in GitHub now where there is recent activity](http://sourceforge.net/projects/pythonnet/)
+* [pythonnet - last update two years ago, seems to be living on in GitHub now where there is recent activity.  Binaries are here but are broken for .Net 4.5 and above](http://sourceforge.net/projects/pythonnet/)
 
-* [Current pythonnet source code home](https://github.com/pythonnet/pythonnet)
+* [Current pythonnet source code home - I built it form here and it is working with .Net 4.5 on Windows 8.1 64 bit OS](https://github.com/pythonnet/pythonnet)
 
 * [Python.net compiled as AnyCPU issue for 64 bit machines](https://mail.python.org/pipermail/pythondotnet/2011-February/001079.html)
 
