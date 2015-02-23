@@ -16,4 +16,15 @@ Some links I found usefull when getting Pythonnet running:
 
 * [Python.Runtime fails on .Net 4.5 and up](https://github.com/pythonnet/pythonnet/issues/3)
 
+* [pythonnet source code home](https://github.com/pythonnet/pythonnet)
+
+* [Windows 8.1 SDK](https://msdn.microsoft.com/en-us/windows/desktop/bg162891.aspx)
+
+* [.Net reflection BindingFlags](https://msdn.microsoft.com/en-us/library/system.reflection.bindingflags%28v=vs.110%29.aspx)
+
+* [binascii hexify (used it for finding those null terminated strings)](http://stackoverflow.com/questions/18339573/binascii-hexlify-returns-binary-as-string-and-not-integer)
+
+* [MSBuild project properties](https://msdn.microsoft.com/en-us/library/bb629394.aspx)
+
+* [Python object protocol](https://docs.python.org/2/c-api/object.html)
 
